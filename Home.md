@@ -1,1 +1,1 @@
-## [계획서](https://github.com/swsnu/swpp18-team3/wiki/proposal)
+## [계획서](https://github.com/7942jun/MKJ_Project/wiki/proposal)
