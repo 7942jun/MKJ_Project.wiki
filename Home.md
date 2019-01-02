@@ -1,1 +1,1 @@
-## [계획서](https://github.com/7942jun/MKJ_Project/wiki/proposal)
+## [계획서](https://github.com/7942jun/MKJ_Project/wiki/계획서)
